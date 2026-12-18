@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alpiboz.github.io/gurcan-bekir-iskender-web/sitemap.xml
