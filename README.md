@@ -7,7 +7,8 @@ Araslar Ev Aletleri bünyesindeki İklimsa ürün portföyünü tanıtan, Gürca
 - İklimsa ürün grupları: duvar tipi, multi, profesyonel seri, VRF, ısı pompası ve havalandırma.
 - Her ürün grubunda kategori bağlantısı ve markaya özel bağlantılar.
 - Sigma, Mitsubishi Heavy, Fujitsu ve Samsung VRF ürün sayfalarına doğrudan yönlendirme.
-- Resmî katalog PDF bağlantıları, keşif formu, kampanyalar ve fiyat listesi erişimi.
+- Resmî katalog PDF bağlantıları, keşif hizmeti, klima seçim sayfası, kampanyalar ve fiyat listesi erişimi.
+- Kullanım alanı, mahal sayısı ve yaklaşık alan bilgisine göre ürün ailesi yönlendirmesi yapan etkileşimli ön seçim aracı; kapasite hesabı yerine geçmediği açıkça belirtilir.
 - Araslar Ev Aletleri hizmet alanları, adres, telefon, WhatsApp ve harita bağlantısı.
 - Mobil uyumlu menü, SEO meta etiketleri, Open Graph ve Schema.org kişi verisi.
 
@@ -30,6 +31,8 @@ Araslar Ev Aletleri bünyesindeki İklimsa ürün portföyünü tanıtan, Gürca
 - [x] Altı ürün grubu eklendi; kategori görselleri ve kart görselleri tıklanabilir.
 - [x] Sigma dâhil marka bağlantıları doğrudan İklimsa'nın ilgili ürün sayfalarına yönlendirildi.
 - [x] Katalog, keşif, kampanya ve fiyat listesi bağlantıları eklendi.
+- [x] Klima seçim aracı ve resmî İklimsa klima seçimi bağlantısı eklendi.
+- [x] Keşif hizmeti hızlı bağlantısı resmî hizmet bilgilendirme sayfasına yönlendirildi.
 - [x] Telefon, WhatsApp, harita ve Araslar bayi sayfası bağlantıları eklendi.
 - [x] Mobil navigasyon ve responsive yerleşim hazırlandı.
 - [ ] GitHub Pages'in etkin olduğunu ve canlı sayfanın tüm görsellerini/bağlantılarını gerçek tarayıcıda doğrulayın.
