@@ -6,6 +6,8 @@ Trabzon'da Araslar Ev Aletleri / İklimsa bayisi için kişisel tanıtım sitesi
 - HTML5, CSS3 ve vanilla JavaScript
 - Harici derleme veya paket kurulumu gerektirmez
 - Mobil uyumlu tek sayfa yapı
+- SEO meta etiketleri, Open Graph paylaşım bilgileri ve Schema.org kişi verisi
+- SVG favicon, robots.txt ve XML sitemap
 
 ## Yerel önizleme
 `index.html` dosyasını tarayıcıda açmanız yeterlidir.
@@ -14,13 +16,17 @@ Trabzon'da Araslar Ev Aletleri / İklimsa bayisi için kişisel tanıtım sitesi
 1. GitHub deposunda **Settings → Pages** bölümünü açın.
 2. **Build and deployment** altında **Deploy from a branch** seçin.
 3. Branch olarak **main**, klasör olarak **/(root)** seçip **Save** düğmesine basın.
-4. Yayın adresi GitHub Pages tarafından oluşturulur.
+4. Yayın adresi: https://alpiboz.github.io/gurcan-bekir-iskender-web/
 
-## Yayın öncesi kontrol listesi
-- [ ] Gürcan Bekir İskender'in onaylı portre fotoğrafını `assets/gurcan-bekir-iskender.jpg` yoluna ekleyip HTML'deki portre alanını gerçek fotoğrafla değiştirin.
+## Yayın öncesi / sonrası kontrol listesi
+- [x] Ana sayfa, ürün aileleri, kişisel tanıtım, iletişim ve mobil menü.
+- [x] Telefon, WhatsApp ve Google Haritalar bağlantıları.
+- [x] SEO temel etiketleri, sosyal paylaşım meta verileri ve yapılandırılmış veri.
+- [x] Favicon, robots.txt ve sitemap.xml.
+- [ ] Gürcan Bekir İskender'in onaylı portre fotoğrafını `assets/gurcan-bekir-iskender.jpg` yoluna ekleyip portre alanını gerçek fotoğrafla değiştirin.
 - [ ] Ürün görsellerinin kullanım izinlerini ve bağlantılarını doğrulayın; mümkünse yetkili ürün görsellerini depoya yerel dosya olarak ekleyin.
-- [ ] Mağazanın adresini, telefonunu ve çalışma saatlerini yayından önce tekrar teyit edin.
+- [ ] GitHub Pages yayınının aktif olduğunu ve tüm sayfa varlıklarının yüklendiğini canlı ortamda doğrulayın.
 - [ ] Gerçek cihazlarda mobil görünümü ve tüm bağlantıları test edin.
 
 ## İçerik notları
-Bu site ürün aileleri hakkında genel bilgilendirme sunar. Model, fiyat, stok, garanti, kapasite ve teknik uygunluk bilgileri teklif veya ürün bazında ayrıca doğrulanmalıdır. Araslar mağazasının faaliyet süresine ilişkin bir ifade, Gürcan Bey'in kişisel deneyim süresi olarak sunulmamıştır.
+Bu site ürün aileleri hakkında genel bilgilendirme sunar. Model, fiyat, stok, garanti, kapasite ve teknik uygunluk bilgileri teklif veya ürün bazında ayrıca doğrulanmalıdır. Araslar mağazasının faaliyet süresine ilişkin bir ifade, Gürcan Bey'in kişisel deneyim süresi olarak sunulmamıştır. Portre alanı, onaylı fotoğraf henüz depoya eklenmediği için geçici yer tutucudur.
