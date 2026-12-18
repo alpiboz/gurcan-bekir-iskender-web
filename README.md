@@ -9,13 +9,14 @@ Araslar Ev Aletleri bünyesindeki İklimsa ürün portföyünü tanıtan, Gürca
 - Sigma, Mitsubishi Heavy, Fujitsu ve Samsung VRF ürün sayfalarına doğrudan yönlendirme.
 - Resmî katalog PDF bağlantıları, keşif hizmeti, klima seçim sayfası, kampanyalar ve fiyat listesi erişimi.
 - Kullanım alanı, mahal sayısı ve yaklaşık alan bilgisine göre ürün ailesi yönlendirmesi yapan etkileşimli ön seçim aracı; kapasite hesabı yerine geçmediği açıkça belirtilir.
+- Teklif oluşturucu: ürün/hizmet satırları, adet ve birim fiyat, indirim, KDV ve genel toplam hesabı; tarayıcıdan yazdırma/PDF kaydetme.
 - Araslar Ev Aletleri hizmet alanları, adres, telefon, WhatsApp ve harita bağlantısı.
 - Mobil uyumlu menü, SEO meta etiketleri, Open Graph ve Schema.org kişi verisi.
 
 ## Teknoloji
 - HTML5, CSS3 ve vanilla JavaScript.
 - Harici derleme veya paket kurulumu gerektirmez.
-- Tek sayfa, duyarlı (responsive) tasarım.
+- Ana tanıtım sayfası ve ayrı teklif oluşturma sayfası; duyarlı (responsive) tasarım.
 
 ## Yerel önizleme
 `index.html` dosyasını tarayıcıda açın.
@@ -32,6 +33,7 @@ Araslar Ev Aletleri bünyesindeki İklimsa ürün portföyünü tanıtan, Gürca
 - [x] Sigma dâhil marka bağlantıları doğrudan İklimsa'nın ilgili ürün sayfalarına yönlendirildi.
 - [x] Katalog, keşif, kampanya ve fiyat listesi bağlantıları eklendi.
 - [x] Klima seçim aracı ve resmî İklimsa klima seçimi bağlantısı eklendi.
+- [x] Teklif oluşturma sayfası eklendi; fiyat, indirim ve KDV hesaplamaları sınırlandırıldı.
 - [x] Keşif hizmeti hızlı bağlantısı resmî hizmet bilgilendirme sayfasına yönlendirildi.
 - [x] Telefon, WhatsApp, harita ve Araslar bayi sayfası bağlantıları eklendi.
 - [x] Mobil navigasyon ve responsive yerleşim hazırlandı.
