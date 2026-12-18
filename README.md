@@ -23,8 +23,8 @@ Trabzon'da Araslar Ev Aletleri / İklimsa bayisi için kişisel tanıtım sitesi
 - [x] Telefon, WhatsApp ve Google Haritalar bağlantıları.
 - [x] SEO temel etiketleri, sosyal paylaşım meta verileri ve yapılandırılmış veri.
 - [x] Favicon, robots.txt ve sitemap.xml.
-- [ ] Gürcan Bekir İskender'in onaylı portre fotoğrafını `assets/gurcan-bekir-iskender.jpg` yoluna ekleyip portre alanını gerçek fotoğrafla değiştirin.
-- [ ] Ürün görsellerinin kullanım izinlerini ve bağlantılarını doğrulayın; mümkünse yetkili ürün görsellerini depoya yerel dosya olarak ekleyin.
+- [x] Gürcan Bekir İskender'in paylaşılan portre fotoğrafı siteye entegre edildi.
+- [x] Altı ürün kategorisinin görselleri resmî İklimsa katalog sayfasındaki görsel varlıklarla eşleştirildi.\n- [ ] Ticari yayından önce İklimsa görsellerinin bu kişisel tanıtım sitesinde kullanım/yeniden yayın iznini yazılı olarak teyit edin; izin yoksa bayi tarafından sağlanan onaylı görselleri kullanın.
 - [ ] GitHub Pages yayınının aktif olduğunu ve tüm sayfa varlıklarının yüklendiğini canlı ortamda doğrulayın.
 - [ ] Gerçek cihazlarda mobil görünümü ve tüm bağlantıları test edin.
 
